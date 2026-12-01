@@ -1,5 +1,7 @@
 import React from "react";
 import { createRoot } from "react-dom/client";
+import "./styles/marck0101-temas.css";
+import "./styles/app-tema.css";
 import "./index.css";
 import App from "./App";
 

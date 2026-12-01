@@ -3,7 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#0d1015" />
+    <meta name="theme-color" content="#141B24" />
+    <meta name="color-scheme" content="dark light" />
+    <!-- Tema da marca marck0101: escuro por padrão; claro se o sistema pedir -->
+    <script>
+      (function () {
+        var claro = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches;
+        document.documentElement.setAttribute("data-theme", claro ? "relatorio" : "relatorio-escuro");
+      })();
+    </script>
 
     <!-- SEO padrão (vale para quem não executa JS). Cada página troca estes
          valores no navegador: src/hooks/useSeo.js -->
