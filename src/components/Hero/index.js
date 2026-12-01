@@ -49,7 +49,7 @@ function Hero({ filme, rotulo }) {
 
         <p className="hero__meta mono">
           {filme.vote_average > 0 && (
-            <span className="hero__nota">
+            <span className="hero__nota mono">
               <FaStar aria-hidden="true" /> {nota(filme.vote_average)}
             </span>
           )}
