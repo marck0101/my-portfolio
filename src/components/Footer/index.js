@@ -12,13 +12,23 @@ function Footer() {
         . Este produto usa a API do TMDB, mas não é endossado nem certificado pelo TMDB. Onde assistir:
         JustWatch.
       </p>
-      <p>
-        Feito por{" "}
-        <a href="https://marck0101.com.br" target="_blank" rel="noopener noreferrer">
-          Marcos Henrique Corrêa
-        </a>{" "}
-        · <span className="mono">{new Date().getFullYear()}</span>
-      </p>
+      <div className="rodape__assinatura">
+        <a
+          className="rodape__marca"
+          href="https://marck0101.com.br"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="marck0101, portfólio de Marcos Henrique Corrêa"
+        >
+          <span className="rodape__m" aria-hidden="true">
+            m<i />
+          </span>
+          <span className="rodape__nome">marck0101</span>
+        </a>
+        <p>
+          Feito por Marcos Henrique Corrêa · <span className="mono">{new Date().getFullYear()}</span>
+        </p>
+      </div>
     </footer>
   );
 }

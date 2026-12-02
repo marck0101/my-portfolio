@@ -38,8 +38,8 @@
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(to top, var(--fundo) 0%, rgba(13, 16, 21, 0.55) 40%, rgba(13, 16, 21, 0.1) 70%),
-    linear-gradient(to right, rgba(13, 16, 21, 0.92) 0%, rgba(13, 16, 21, 0.45) 45%, transparent 75%);
+  background: linear-gradient(to top, var(--fundo) 0%, rgba(var(--fundo-rgb), 0.55) 40%, rgba(var(--fundo-rgb), 0.1) 70%),
+    linear-gradient(to right, rgba(var(--fundo-rgb), 0.92) 0%, rgba(var(--fundo-rgb), 0.45) 45%, transparent 75%);
 }
 
 .hero__conteudo {
@@ -64,7 +64,7 @@
   line-height: 1.05;
   letter-spacing: -0.015em;
   text-wrap: balance;
-  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.5);
+  text-shadow: var(--sombra-texto);
 }
 
 .hero__meta {
@@ -84,7 +84,7 @@
 }
 
 .hero__nota svg {
-  color: var(--estrela);
+  color: var(--destaque);
 }
 
 .hero__sinopse {
@@ -96,7 +96,7 @@
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
-  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.6);
+  text-shadow: var(--sombra-texto);
 }
 
 .hero__direcao {

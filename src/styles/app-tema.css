@@ -1,0 +1,19 @@
+/* Next Movies · tokens derivados dos temas da marca
+   Só o que o app precisa e o contrato de temas não tem: cor em canais RGB
+   (para véus e vidros sobre pôster/backdrop, que trocam com o tema).
+   Fonte dos temas: marck0101-temas.css (cópia de C:\dev\blog\_marca, não editar aqui). */
+
+:root,
+[data-theme="relatorio"] {
+  --fundo-rgb: 244, 241, 234; /* #F4F1EA */
+  --texto-rgb: 28, 39, 51; /* #1C2733 */
+  --sombra-texto: none;
+  color-scheme: light;
+}
+
+[data-theme="relatorio-escuro"] {
+  --fundo-rgb: 20, 27, 36; /* #141B24 */
+  --texto-rgb: 244, 241, 234; /* #F4F1EA */
+  --sombra-texto: 0 2px 24px rgba(0, 0, 0, 0.5);
+  color-scheme: dark;
+}
